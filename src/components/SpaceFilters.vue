@@ -26,5 +26,13 @@ defineEmits(['update:busqueda', 'update:tipo', 'update:soloLibres', 'limpiar'])
       <input type="checkbox" :checked="soloLibres" @change="$emit('update:soloLibres', $event.target.checked)" />
       Solo con horarios libres
     </label>
+    <button
+      v-if="busqueda || tipo || soloLibres"
+      type="button"
+      class="btn btn--ghost"
+      @click="$emit('limpiar')"
+    >
+      Limpiar filtros
+    </button>
   </form>
 </template>
