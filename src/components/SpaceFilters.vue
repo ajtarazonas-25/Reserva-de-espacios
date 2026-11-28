@@ -5,7 +5,7 @@ defineProps({
   tipo: String,
   soloLibres: Boolean,
 })
-defineEmits(['update:busqueda', 'update:tipo', 'update:soloLibres'])
+defineEmits(['update:busqueda', 'update:tipo', 'update:soloLibres', 'limpiar'])
 </script>
 
 <template>
