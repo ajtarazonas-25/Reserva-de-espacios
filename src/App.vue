@@ -12,5 +12,5 @@ import ReservasView from './views/ReservasView.vue'
   <main class="wrap">
     <ReservasView />
   </main>
-  <footer class="wrap site-footer">Todos los derechos reservados @AJ-Tarazona25</footer>
+  <footer class="wrap site-footer"> Desarrollado por Andrés Julian Tarazona y Eva Sandrith Vergara </footer>
 </template>
