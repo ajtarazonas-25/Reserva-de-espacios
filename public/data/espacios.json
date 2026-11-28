@@ -1,0 +1,27 @@
+[
+  { "id": 1, "nombre": "Sala Andes", "tipo": "Sala de reuniones", "capacidad": 8, "ubicacion": "Piso 2", "equipo": ["TV 55\"", "Pizarra"],
+    "horarios": [
+      { "id": "1-a", "fecha": "2026-12-01", "hora": "08:00 - 10:00", "disponible": true },
+      { "id": "1-b", "fecha": "2026-12-01", "hora": "10:00 - 12:00", "disponible": false },
+      { "id": "1-c", "fecha": "2026-12-02", "hora": "14:00 - 16:00", "disponible": true } ] },
+  { "id": 2, "nombre": "Auditorio Chicamocha", "tipo": "Auditorio", "capacidad": 80, "ubicacion": "Piso 1", "equipo": ["Proyector", "Sonido", "Micrófonos"],
+    "horarios": [
+      { "id": "2-a", "fecha": "2026-12-03", "hora": "09:00 - 12:00", "disponible": true },
+      { "id": "2-b", "fecha": "2026-12-03", "hora": "14:00 - 17:00", "disponible": true } ] },
+  { "id": 3, "nombre": "Lab Cómputo 1", "tipo": "Laboratorio", "capacidad": 25, "ubicacion": "Bloque B", "equipo": ["25 PCs", "Wi-Fi"],
+    "horarios": [
+      { "id": "3-a", "fecha": "2026-12-01", "hora": "08:00 - 10:00", "disponible": false },
+      { "id": "3-b", "fecha": "2026-12-02", "hora": "10:00 - 12:00", "disponible": false } ] },
+  { "id": 4, "nombre": "Cancha Múltiple", "tipo": "Deportivo", "capacidad": 20, "ubicacion": "Zona exterior", "equipo": ["Iluminación", "Vestieres"],
+    "horarios": [
+      { "id": "4-a", "fecha": "2026-12-04", "hora": "16:00 - 17:00", "disponible": true },
+      { "id": "4-b", "fecha": "2026-12-04", "hora": "17:00 - 18:00", "disponible": true },
+      { "id": "4-c", "fecha": "2026-12-05", "hora": "08:00 - 09:00", "disponible": true } ] },
+  { "id": 5, "nombre": "Sala Fenix", "tipo": "Sala de reuniones", "capacidad": 12, "ubicacion": "Piso 3", "equipo": ["Videoconferencia"],
+    "horarios": [
+      { "id": "5-a", "fecha": "2026-12-02", "hora": "08:00 - 09:30", "disponible": true },
+      { "id": "5-b", "fecha": "2026-12-03", "hora": "11:00 - 12:30", "disponible": true } ] },
+  { "id": 6, "nombre": "Estudio Creativo", "tipo": "Laboratorio", "capacidad": 6, "ubicacion": "Bloque C", "equipo": ["Fondo infinito", "Luces"],
+    "horarios": [
+      { "id": "6-a", "fecha": "2026-12-05", "hora": "10:00 - 13:00", "disponible": true } ] }
+]
