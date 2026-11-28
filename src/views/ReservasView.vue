@@ -44,6 +44,12 @@ function elegir(sel) {
   seleccion.value = sel
 }
 
+function limpiarFiltros() {
+  busqueda.value = ''
+  tipo.value = ''
+  soloLibres.value = false
+}
+
 function reservaConfirmada(reserva) {
   // Marca el horario como ocupado en el estado local
   const espacio = espacios.value.find((e) => e.id === reserva.espacioId)
@@ -81,7 +87,15 @@ function reservaConfirmada(reserva) {
   </StatusMessage>
 
   <template v-else>
-    <SpaceFilters v-model:busqueda="busqueda" v-model:tipo="tipo" v-model:solo-libres="soloLibres" :tipos="tipos" />
+    <SpaceFilters
+      v-model:busqueda="busqueda"
+      v-model:tipo="tipo"
+      v-model:solo-libres="soloLibres"
+      :tipos="tipos"
+      @limpiar="limpiarFiltros"
+    />
+
+    <p class="meta">Mostrando {{ filtrados.length }} de {{ espacios.length }} espacios</p>
 
     <StatusMessage v-if="!filtrados.length" tipo="empty" titulo="Sin resultados">
       Ningún espacio coincide con los filtros. Prueba quitar alguno.
